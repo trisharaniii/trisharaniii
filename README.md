@@ -158,22 +158,19 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/trisha-rani-thrivalluri">
+<a href="https://linkedin.com/https://www.linkedin.com/in/trisha-rani-thrivalluri-7519722ba/">
   <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="https://x.com/REPLACE_X_USERNAME">
   <img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X">
 </a>
-<a href="https://instagram.com/REPLACE_INSTAGRAM_USERNAME">
+<a href="https://instagram.com/trishaaa__raniii">
   <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-<a href="https://tiktok.com/@REPLACE_TIKTOK_USERNAME">
-  <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
-<a href="https://youtube.com/@REPLACE_YOUTUBE_HANDLE">
+
+<a href="https://youtube.com/Bangaru_vth_Bindu">
   <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
-<a href="mailto:REPLACE_EMAIL">
+<a href="mailto:trisharanithrivalluri@gmail.com">
   <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
