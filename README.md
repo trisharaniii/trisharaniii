@@ -12,7 +12,7 @@
 
 <!-- ═══════════════════════ TYPING SVG ═══════════════════════ -->
 <a href="https://github.com/trisharaniii">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=640&height=50&lines=AI+%26+Backend+Engineer;Building+APIs%2C+SQL+pipelines+%26+AI+apps;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation;Building+things+I+love+%F0%9F%92%97" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=640&height=50&lines=Full+Stack+Developer+%28Python%29;Building+APIs%2C+SQL+pipelines+%26+AI+apps;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation;Building+things+I+love+%F0%9F%92%97" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -39,7 +39,7 @@
 
 <br>
 
-👩‍💻 &nbsp;I'm a **B.Tech CSE '27 student & AI/Backend builder** based in **Nizamabad / Telangana, India**
+👩‍💻 &nbsp;I'm a **B.Tech CSE '27 student & Full Stack Developer (Python)** based in **Nizamabad / Telangana, India**
 
 🔭 &nbsp;Currently working on **Cloud Nest, AGROIQ & HirePulse AI**
 
@@ -55,7 +55,7 @@
 
 </td>
     <td width="35%" align="center" valign="middle">
-      <img src="REPLACE_WITH_ILLUSTRATION_URL" alt="About me illustration" width="100%">
+      <img src="profile.jpg" alt="Trisha Rani Thrivalluri" width="210" style="border-radius: 50%;">
     </td>
   </tr>
 </table>
@@ -107,50 +107,6 @@
 
 </div>
 
-<!--
-  ┌──────────────────────────────────────────────────────────────┐
-  │  GITHUB ACTION SETUP (Contribution Snake)                    │
-  │  Create the file: .github/workflows/snake.yml                │
-  │  Then go to Actions → "Generate Snake" → Run workflow.       │
-  │  Make sure Settings → Actions → Workflow permissions is set  │
-  │  to "Read and write permissions".                            │
-  └──────────────────────────────────────────────────────────────┘
-
-  name: Generate Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"      # runs every day at 00:00 UTC
-    workflow_dispatch:          # allows manual runs
-    push:
-      branches:
-        - main
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      timeout-minutes: 10
-      steps:
-        - name: Generate snake animation
-          uses: Platane/snk/svg-only@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-snake.svg
-              dist/github-snake-dark.svg?palette=github-dark
-
-        - name: Push to output branch
-          uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
 <br>
 
 <!-- ═══════════════════════ CONNECT ═══════════════════════ -->
@@ -158,16 +114,13 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/https://www.linkedin.com/in/trisha-rani-thrivalluri-7519722ba/">
+<a href="https://www.linkedin.com/in/trisha-rani-thrivalluri-7519722ba/">
   <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="https://x.com/REPLACE_X_USERNAME">
-  <img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-<a href="https://instagram.com/trishaaa__raniii">
+<a href="https://www.instagram.com/trishaaa__raniii/">
   <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-
-<a href="https://youtube.com/Bangaru_vth_Bindu">
+</a>
+<a href="https://www.youtube.com/@Bangaru_vth_Bindu">
   <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 <a href="mailto:trisharanithrivalluri@gmail.com">
