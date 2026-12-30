@@ -2,9 +2,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Software%20Developer&fontColor=ffffff&fontSize=36&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Software%20Developer&fontColor=1f1f1f&fontSize=36&animation=fadeIn">
-  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Software%20Developer&fontColor=1f1f1f&fontSize=36&animation=fadeIn" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Software%20Developer%20(Python)&fontColor=ffffff&fontSize=34&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Software%20Developer%20(Python)&fontColor=1f1f1f&fontSize=34&animation=fadeIn">
+  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Software%20Developer%20(Python)&fontColor=1f1f1f&fontSize=34&animation=fadeIn" width="100%">
 </picture>
 
 <!-- ═══════════════════════ TITLE ═══════════════════════ -->
@@ -12,7 +12,7 @@
 
 <!-- ═══════════════════════ TYPING SVG ═══════════════════════ -->
 <a href="https://github.com/trisharaniii">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=680&height=50&lines=Software+Developer+%7C+Full+Stack+%28Python%29;Building+APIs%2C+SQL+Pipelines+%26+AI+Apps;Java+%7C+C+%7C+Python+%7C+Web+%26+Databases;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&height=50&lines=Software+Developer+%28Python%29;Building+APIs%2C+SQL+Pipelines+%26+AI+Apps;Python+%7C+C+%7C+HTML%2C+CSS+%26+JS+%7C+Databases;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -36,15 +36,18 @@
 <table align="center" width="100%">
   <tr>
     <td width="68%" valign="middle">
-      <p>👩‍💻 &nbsp;<strong>Software Developer</strong> &amp; B.Tech CSE '27 student based in <strong>Nizamabad / Telangana, India</strong></p>
+      <p>👩‍💻 &nbsp;<strong>Software Developer (Python)</strong> &amp; B.Tech CSE '27 student based in <strong>Nizamabad / Telangana, India</strong></p>
       <p>🔭 &nbsp;Currently building <strong>Cloud Nest</strong>, <strong>AGROIQ</strong> &amp; <strong>HirePulse AI</strong></p>
       <p>🌱 &nbsp;Deepening skills in <strong>Python DSA</strong>, <strong>FastAPI</strong> &amp; <strong>cloud systems</strong></p>
+      <p>☕ &nbsp;<strong>Also exploring:</strong> <mark><strong>Java</strong></mark> (backend porting &amp; automation testing practice)</p>
       <p>🤝 &nbsp;Open to collaborating on <strong>AI apps</strong>, <strong>backend APIs</strong>, <strong>data pipelines</strong> &amp; <strong>hackathons</strong></p>
-      <p>💬 &nbsp;Ask me about <strong>Python, Java, C, SQL/PostgreSQL/Supabase</strong> &amp; hackathon builds</p>
+      <p>💬 &nbsp;Ask me about <strong>Python, C, SQL/PostgreSQL/Supabase</strong> &amp; hackathon builds</p>
       <p>⚡ &nbsp;Fun fact: Co-organized <strong>VIBEATHON</strong> and love turning ideas into working prototypes</p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="profile.jpg" alt="Trisha Rani Thrivalluri" width="200" style="border-radius: 50%;">
+      <img src="professional_profile_under_1MB.jpg" alt="Trisha Rani Thrivalluri" width="210">
+      <br>
+      <sub><strong>Trisha Rani Thrivalluri</strong></sub>
     </td>
   </tr>
 </table>
@@ -56,23 +59,23 @@
 
 <div align="center">
 
-  <h3>Languages &amp; Frameworks</h3>
+  <h3>Languages, Web &amp; Frameworks</h3>
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,fastapi,html,css,js,vite&perline=8&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,c,fastapi,html,css,js,vite&perline=8&theme=light">
-      <img alt="Languages and Frameworks" src="https://skillicons.dev/icons?i=python,java,c,fastapi,html,css,js,vite&perline=8">
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,c,fastapi,html,css,js,vite&perline=7&theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,c,fastapi,html,css,js,vite&perline=7&theme=light">
+      <img alt="Languages, Web and Frameworks" src="https://skillicons.dev/icons?i=python,c,fastapi,html,css,js,vite&perline=7">
     </picture>
   </a>
 
   <br><br>
 
-  <h3>Databases &amp; Tooling</h3>
+  <h3>Databases &amp; Developer Tools</h3>
   <a href="https://skillicons.dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,git,github,linux,docker,vscode&perline=8&theme=dark">
       <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,git,github,linux,docker,vscode&perline=8&theme=light">
-      <img alt="Databases and Tooling" src="https://skillicons.dev/icons?i=postgres,supabase,mysql,git,github,linux,docker,vscode&perline=8">
+      <img alt="Databases and Developer Tools" src="https://skillicons.dev/icons?i=postgres,supabase,mysql,git,github,linux,docker,vscode&perline=8">
     </picture>
   </a>
 
