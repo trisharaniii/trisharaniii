@@ -2,9 +2,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Java%20Full%20Stack%20Developer&fontColor=ffffff&fontSize=34&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Java%20Full%20Stack%20Developer&fontColor=1f1f1f&fontSize=34&animation=fadeIn">
-  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Java%20Full%20Stack%20Developer&fontColor=1f1f1f&fontSize=34&animation=fadeIn" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Aspiring%20Java%20Full%20Stack%20Developer&fontColor=ffffff&fontSize=32&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Aspiring%20Java%20Full%20Stack%20Developer&fontColor=1f1f1f&fontSize=32&animation=fadeIn">
+  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Aspiring%20Java%20Full%20Stack%20Developer&fontColor=1f1f1f&fontSize=32&animation=fadeIn" width="100%">
 </picture>
 
 <!-- ═══════════════════════ TITLE ═══════════════════════ -->
@@ -12,7 +12,7 @@
 
 <!-- ═══════════════════════ TYPING SVG ═══════════════════════ -->
 <a href="https://github.com/trisharaniii">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=720&height=50&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+REST+APIs+%7C+SQL;HTML%2C+CSS+%26+JavaScript+Frontend+Builds;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=760&height=50&lines=Aspiring+Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+REST+APIs+%7C+SQL;HTML%2C+CSS+%26+JavaScript+Frontend+Builds;B.Tech+CSE+%2727+%7C+Cloud+%26+Automation" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -21,10 +21,8 @@
 <a href="https://github.com/trisharaniii?tab=followers">
   <img src="https://img.shields.io/github/followers/trisharaniii?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=FF69B4&labelColor=1f1f1f" alt="GitHub Followers">
 </a>
-<a href="https://github.com/trisharaniii/cloudops-incident-tracker">
-  <img src="https://img.shields.io/github/stars/trisharaniii/cloudops-incident-tracker?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=EF93C4&labelColor=1f1f1f" alt="GitHub Stars">
-</a>
 <img src="https://img.shields.io/badge/Focus-Java%20Full%20Stack-FF69B4?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=1f1f1f" alt="Java Full Stack">
+<img src="https://img.shields.io/badge/Backend-Spring%20Boot-EF93C4?style=for-the-badge&logo=springboot&logoColor=white&labelColor=1f1f1f" alt="Spring Boot">
 <img src="https://komarev.com/ghpvc/?username=trisharaniii&style=for-the-badge&label=Profile+Views&color=F8BBD0&labelColor=1f1f1f" alt="Profile Views">
 
 </div>
@@ -37,7 +35,7 @@
 <table align="center" width="100%">
   <tr>
     <td width="68%" valign="middle">
-      <p>☕ &nbsp;<strong>Java Full Stack Developer</strong> &amp; B.Tech CSE '27 student based in <strong>Nizamabad / Telangana, India</strong></p>
+      <p>☕ &nbsp;<strong>Aspiring Java Full Stack Developer</strong> &amp; B.Tech CSE '27 student based in <strong>Nizamabad / Telangana, India</strong></p>
       <p>🔭 &nbsp;Currently building <strong>Cloud Nest</strong> (porting backend to <strong>Java</strong>), <strong>AGROIQ</strong> &amp; <strong>HirePulse AI</strong></p>
       <p>🌱 &nbsp;Deepening skills in <strong>Java</strong>, <strong>OOP &amp; DSA</strong>, <strong>SQL/PostgreSQL</strong> &amp; <strong>full-stack web apps</strong></p>
       <p>🛠️ &nbsp;Also experienced with <strong>Python</strong>, <strong>FastAPI</strong>, <strong>C</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong> &amp; <strong>Supabase</strong></p>
@@ -45,7 +43,7 @@
       <p>⚡ &nbsp;Fun fact: Co-organized <strong>VIBEATHON</strong> and love turning ideas into working prototypes</p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="professional_profile_under_1MB.jpg" alt="Trisha Rani Thrivalluri" width="210">
+      <img src="https://raw.githubusercontent.com/trisharaniii/trisharaniii/main/professional_profile_under_1MB.jpg" alt="Trisha Rani Thrivalluri" width="210">
       <br>
       <sub><strong>Trisha Rani Thrivalluri</strong></sub>
     </td>
